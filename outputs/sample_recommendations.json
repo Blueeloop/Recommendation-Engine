@@ -1,0 +1,253 @@
+{
+  "demo_user_id": 1,
+  "recommendations": {
+    "popularity": [
+      {
+        "rank": 1,
+        "item_id": 294,
+        "title": "Liar Liar (1997)",
+        "score": 481.0031559251559
+      },
+      {
+        "rank": 2,
+        "item_id": 286,
+        "title": "English Patient, The (1996)",
+        "score": 478.003669456067
+      },
+      {
+        "rank": 3,
+        "item_id": 288,
+        "title": "Scream (1996)",
+        "score": 476.0034411764706
+      },
+      {
+        "rank": 4,
+        "item_id": 300,
+        "title": "Air Force One (1997)",
+        "score": 429.0036317016317
+      },
+      {
+        "rank": 5,
+        "item_id": 313,
+        "title": "Titanic (1997)",
+        "score": 345.0042434782609
+      },
+      {
+        "rank": 6,
+        "item_id": 405,
+        "title": "Mission: Impossible (1996)",
+        "score": 343.00330903790086
+      },
+      {
+        "rank": 7,
+        "item_id": 748,
+        "title": "Saint, The (1997)",
+        "score": 311.00310932475884
+      },
+      {
+        "rank": 8,
+        "item_id": 423,
+        "title": "E.T. the Extra-Terrestrial (1982)",
+        "score": 299.0038428093645
+      },
+      {
+        "rank": 9,
+        "item_id": 318,
+        "title": "Schindler's List (1993)",
+        "score": 297.004468013468
+      },
+      {
+        "rank": 10,
+        "item_id": 276,
+        "title": "Leaving Las Vegas (1995)",
+        "score": 297.0037003367003
+      }
+    ],
+    "content_based_genres": [
+      {
+        "rank": 1,
+        "item_id": 1626,
+        "title": "Nobody Loves Me (Keiner liebt mich) (1994)",
+        "score": 398.0856268253386
+      },
+      {
+        "rank": 2,
+        "item_id": 1627,
+        "title": "Wife, The (1995)",
+        "score": 398.0856268253386
+      },
+      {
+        "rank": 3,
+        "item_id": 1631,
+        "title": "Slingshot, The (1993)",
+        "score": 398.0856268253386
+      },
+      {
+        "rank": 4,
+        "item_id": 1633,
+        "title": "\u00c1 k\u00f6ldum klaka (Cold Fever) (1994)",
+        "score": 398.0856268253386
+      },
+      {
+        "rank": 5,
+        "item_id": 1170,
+        "title": "Spanking the Monkey (1994)",
+        "score": 398.0856268253386
+      },
+      {
+        "rank": 6,
+        "item_id": 1165,
+        "title": "Big Bully (1996)",
+        "score": 398.0856268253386
+      },
+      {
+        "rank": 7,
+        "item_id": 1074,
+        "title": "Reality Bites (1994)",
+        "score": 398.0856268253386
+      },
+      {
+        "rank": 8,
+        "item_id": 1103,
+        "title": "Trust (1990)",
+        "score": 398.0856268253386
+      },
+      {
+        "rank": 9,
+        "item_id": 1061,
+        "title": "Evening Star, The (1996)",
+        "score": 398.0856268253386
+      },
+      {
+        "rank": 10,
+        "item_id": 1186,
+        "title": "Inkwell, The (1994)",
+        "score": 398.0856268253386
+      }
+    ],
+    "item_item_cf": [
+      {
+        "rank": 1,
+        "item_id": 423,
+        "title": "E.T. the Extra-Terrestrial (1982)",
+        "score": 393.10590343253597
+      },
+      {
+        "rank": 2,
+        "item_id": 568,
+        "title": "Speed (1994)",
+        "score": 367.8344339916914
+      },
+      {
+        "rank": 3,
+        "item_id": 655,
+        "title": "Stand by Me (1986)",
+        "score": 367.45086582932566
+      },
+      {
+        "rank": 4,
+        "item_id": 403,
+        "title": "Batman (1989)",
+        "score": 364.1825982642018
+      },
+      {
+        "rank": 5,
+        "item_id": 385,
+        "title": "True Lies (1994)",
+        "score": 363.29826836221963
+      },
+      {
+        "rank": 6,
+        "item_id": 318,
+        "title": "Schindler's List (1993)",
+        "score": 357.41915711609215
+      },
+      {
+        "rank": 7,
+        "item_id": 357,
+        "title": "One Flew Over the Cuckoo's Nest (1975)",
+        "score": 352.9189454104087
+      },
+      {
+        "rank": 8,
+        "item_id": 367,
+        "title": "Clueless (1995)",
+        "score": 351.33928217673514
+      },
+      {
+        "rank": 9,
+        "item_id": 433,
+        "title": "Heathers (1989)",
+        "score": 345.9008503997264
+      },
+      {
+        "rank": 10,
+        "item_id": 393,
+        "title": "Mrs. Doubtfire (1993)",
+        "score": 345.24163835422326
+      }
+    ],
+    "matrix_factorization_svd": [
+      {
+        "rank": 1,
+        "item_id": 732,
+        "title": "Dave (1993)",
+        "score": 3.6234582072889756
+      },
+      {
+        "rank": 2,
+        "item_id": 318,
+        "title": "Schindler's List (1993)",
+        "score": 3.1970176872770693
+      },
+      {
+        "rank": 3,
+        "item_id": 357,
+        "title": "One Flew Over the Cuckoo's Nest (1975)",
+        "score": 3.0828918022474876
+      },
+      {
+        "rank": 4,
+        "item_id": 385,
+        "title": "True Lies (1994)",
+        "score": 2.8771536565581064
+      },
+      {
+        "rank": 5,
+        "item_id": 276,
+        "title": "Leaving Las Vegas (1995)",
+        "score": 2.8009979820555255
+      },
+      {
+        "rank": 6,
+        "item_id": 475,
+        "title": "Trainspotting (1996)",
+        "score": 2.78675998619277
+      },
+      {
+        "rank": 7,
+        "item_id": 285,
+        "title": "Secrets & Lies (1996)",
+        "score": 2.7689837514792366
+      },
+      {
+        "rank": 8,
+        "item_id": 273,
+        "title": "Heat (1995)",
+        "score": 2.542855829116783
+      },
+      {
+        "rank": 9,
+        "item_id": 455,
+        "title": "Jackie Chan's First Strike (1996)",
+        "score": 2.538538646865703
+      },
+      {
+        "rank": 10,
+        "item_id": 403,
+        "title": "Batman (1989)",
+        "score": 2.5237901331141304
+      }
+    ]
+  }
+}

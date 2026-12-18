@@ -1,0 +1,81 @@
+{
+  "dataset": "MovieLens 100K",
+  "split": "leave-last-out per user (by timestamp); test users/items restricted to those seen in train",
+  "n_ratings_train": 99057,
+  "n_ratings_test": 940,
+  "n_users": 943,
+  "n_items": 1679,
+  "models": [
+    {
+      "model": "content_based_genres",
+      "k": 5,
+      "recall": 0.011702127659574468,
+      "ndcg": 0.006916815746061053,
+      "users": 940
+    },
+    {
+      "model": "content_based_genres",
+      "k": 10,
+      "recall": 0.02127659574468085,
+      "ndcg": 0.009890888119992914,
+      "users": 940
+    },
+    {
+      "model": "item_item_cf",
+      "k": 5,
+      "recall": 0.03829787234042553,
+      "ndcg": 0.022455082646370382,
+      "users": 940
+    },
+    {
+      "model": "item_item_cf",
+      "k": 10,
+      "recall": 0.06063829787234042,
+      "ndcg": 0.029486136362556852,
+      "users": 940
+    },
+    {
+      "model": "matrix_factorization_svd",
+      "k": 5,
+      "recall": 0.047872340425531915,
+      "ndcg": 0.027339403688296456,
+      "users": 940
+    },
+    {
+      "model": "matrix_factorization_svd",
+      "k": 10,
+      "recall": 0.08297872340425531,
+      "ndcg": 0.038454597053210866,
+      "users": 940
+    },
+    {
+      "model": "popularity",
+      "k": 5,
+      "recall": 0.03404255319148936,
+      "ndcg": 0.02036086577888909,
+      "users": 940
+    },
+    {
+      "model": "popularity",
+      "k": 10,
+      "recall": 0.05,
+      "ndcg": 0.025376530376134698,
+      "users": 940
+    }
+  ],
+  "cold_start": {
+    "users_with_lt_5_ratings_train": 0,
+    "users_with_lt_10_ratings_train": 0,
+    "items_with_lt_5_ratings_train": 331,
+    "items_with_lt_10_ratings_train": 535,
+    "total_users": 943,
+    "total_items": 1679
+  },
+  "notes": [
+    "Popularity baseline recommends globally popular unseen items.",
+    "Content-based model uses cosine similarity over movie genre vectors, scored by user history.",
+    "Item-item CF uses cosine similarity over item-user rating vectors.",
+    "Matrix factorization uses TruncatedSVD (50 components) on the user-item rating matrix.",
+    "Evaluation uses Recall@K and NDCG@K on the held-out last interaction per user (consistent protocol across models)."
+  ]
+}
